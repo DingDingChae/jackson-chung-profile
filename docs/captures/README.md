@@ -11,3 +11,7 @@ These images were captured from the production build at commit `22838938874c714d
 | `command-palette-2283893.png` | Keyboard-accessible command palette | Visually inspected |
 
 The captures document only the states listed here. They do not imply that every inventory row has completed built-output verification.
+
+## Source equivalence
+
+The capture source commit is `22838938874c714df7d2981b577436da43770cfb`. The release commit is `61bd0d97f4856d227cc09064951c7d172b1515c9`. The exact source comparison for `src/App.tsx`, `src/styles.css`, `src/main.tsx`, and `index.html` is clean, so the captured rendering sources are equivalent between those commits. The later release changes are publication and evidence records. These images remain evidence for the listed states, but they are not described as captures taken from the final release commit.

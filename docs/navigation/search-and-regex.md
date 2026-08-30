@@ -1,8 +1,12 @@
 # Search and regular expressions
 
-Every search field has an adjacent anchored workbench. Plain text is the default. The workbench exposes the real JavaScript engine, flags, escaping, Unicode, groups, alternation, lookarounds where supported, replacement templates, match tables, timing, zero-width handling, saved snippets, import, export, and capability warnings.
+Current state: browser equivalent.
 
-Patterns and sample text are bounded and evaluated locally. Risky backtracking is reported. Each search surface owns isolated query, flags, validation, history, and saved snippets.
+Current limitation: The current browser equivalent validates JavaScript patterns and flags but does not yet expose the full parser, replacement, profiling, and trace workbench.
+
+The current browser equivalent has a plain-text surface search and an anchored pattern dialog that validates JavaScript expressions and flags. Plain text remains the default.
+
+The complete parser, replacement preview, profiling, trace view, saved snippets, and per-surface advanced state are not available yet. The current validation is local and does not claim those missing capabilities.
 
 Suggested articles: [Command palette](command-palette.md), [Tabs and groups](tabs-and-groups.md).
 

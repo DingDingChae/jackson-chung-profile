@@ -1,8 +1,12 @@
 # Local AI manager
 
-The local AI manager detects a documented local service before showing health, version, models, tags, pulls, chat, attachments, and harness controls. It does not invent catalog entries or fall back to a cloud service. Search uses the full regular-expression workbench.
+Current state: browser equivalent.
 
-Browser limits such as CORS, mixed content, private-network access, and unavailable local endpoints are shown with exact recovery guidance. The page never claims a connection, model fit, pull, or launch until the local response passes validation. Arbitrary shell commands are not accepted.
+Current limitation: The current browser equivalent checks a loopback version endpoint only. Model catalog, pulls, chat, and harness launch require a verified local mediator.
+
+The current browser equivalent checks a loopback version endpoint. It does not expose the model catalog, pulls, chat, attachments, or harness controls without a verified local mediator.
+
+Browser limits such as CORS, mixed content, private-network access, and unavailable local endpoints are shown with exact recovery guidance. The page never claims a connection until the response passes validation, and it does not accept arbitrary shell commands.
 
 Suggested articles: [Search and regular expressions](../navigation/search-and-regex.md), [Offline documentation](../core/offline-docs.md).
 

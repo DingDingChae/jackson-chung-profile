@@ -1,8 +1,12 @@
 # Unlock ladder
 
-The unlock ladder is only for browser-local toy-lock waits. It clears a wait, never a credential, never creates a session, and never restores an attempt budget. Challenges are bounded and the local limitation is stated plainly.
+Current state: unavailable.
 
-The sequence is a dish question, arithmetic, a timed mole round, and then the existing wait. School mode begins at arithmetic. The ladder cannot be used as real authentication.
+Current limitation: No credential-backed lockout prompt exists in the current static profile, so there is no safe ladder to expose.
+
+The current profile has no credential-backed lockout prompt and therefore exposes no unlock ladder. The ladder contract applies only to a future browser-local toy-lock wait and must never authenticate a visitor.
+
+When implemented, the sequence will be a dish question, arithmetic, a timed mole round, and then the existing wait, with School mode beginning at arithmetic. Those stages are not present in the current profile.
 
 Suggested articles: [Toy locks](toy-locks.md), [Language and tone](../core/language-and-tone.md).
 

@@ -2,6 +2,8 @@
 
 This directory contains the public documentation for the Jackson Chung profile. Each article names behavior, configuration, failure states, privacy boundaries, and verification. The built page bundles these articles for offline reading.
 
+The typed `src/docsContent.ts` catalog imports these Markdown files directly at build time. It exposes each article's title, stable slug, raw body, and validated internal-link targets so the documentation browser can resolve links without a second copy of the content.
+
 ## Articles
 
 - [Version provenance](core/version-provenance.md)

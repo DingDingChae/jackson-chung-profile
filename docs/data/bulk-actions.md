@@ -1,8 +1,12 @@
 # Bulk actions
 
-Every list, table, grid, history panel, notification center, and authenticator list supports multi-select, range selection, keyboard selection, page or all-match select-all, inverse selection, and the applicable bulk operations. A preview distinguishes selected items from items that will change and explains exclusions.
+Current state: unavailable.
 
-Long batches are bounded, cancellable, resumable where safe, and represented in local history.
+Current limitation: The current profile has no multi-select collection with bulk actions.
+
+The current profile has no multi-select collection and therefore no complete bulk-action surface. Its notification and tool cards are individual controls, not evidence of collection-wide bulk behavior.
+
+When a batch surface is added, long operations must be bounded, cancellable, resumable where safe, and represented in local history.
 
 Suggested articles: [Exports](exports.md), [Notifications](notifications.md).
 

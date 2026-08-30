@@ -15,6 +15,13 @@
     "phoneNumberPresent": false,
     "sourceResumePresent": false
   },
+  "sourceEquivalence": {
+    "captureCommit": "22838938874c714df7d2981b577436da43770cfb",
+    "releaseCommit": "61bd0d97f4856d227cc09064951c7d172b1515c9",
+    "scope": ["src/App.tsx", "src/styles.css", "src/main.tsx", "index.html"],
+    "proof": "git diff --quiet 22838938874c714df7d2981b577436da43770cfb 61bd0d97f4856d227cc09064951c7d172b1515c9 -- src/App.tsx src/styles.css src/main.tsx index.html",
+    "result": "The captured rendering sources are byte-equivalent between the capture commit and release commit. Later changes are publication and evidence records, so these captures are not presented as final-release captures."
+  },
   "captures": [
     {
       "path": "docs/captures/profile-home-2283893.png",

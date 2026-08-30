@@ -1,8 +1,12 @@
 # Support Tickets
 
-Support Tickets is a local recovery surface reachable from the unlock prompt, lock settings, and Help. It creates a local number, category, severity, status, and canned response, then gives the user the exact storage-reset instructions needed for recovery.
+Current state: browser equivalent.
 
-The surface states plainly that nothing is sent, no network request is made, no ticket exists outside this device, and no person is reading it. It never deletes data automatically.
+Current limitation: The current profile creates a local recovery notice. It does not open an application-data folder because static hosting has no such folder API.
+
+The current profile exposes a local recovery notice from its lock settings. It does not yet provide the full Support Tickets form, ticket number, category, severity, status, or unlock-prompt entry route.
+
+The recovery notice states that nothing is sent and no person is reading it. It never deletes data automatically. A full local ticket surface remains a browser-equivalent limitation.
 
 Suggested articles: [Toy locks](toy-locks.md), [Local history](../data/local-history.md).
 

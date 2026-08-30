@@ -1,8 +1,12 @@
 # Local history
 
-Browser-local history records settings, tabs, appearance, locks, authenticator metadata, display name, imports, exports, restores, and bulk actions. Restoring creates a new revision. The history surface supports date range, typed dates, action filters, text search, diff, labels, retention, pruning, and redacted export.
+Current state: unavailable.
 
-Secrets and usable credential values are never stored in plaintext history. A failed history write is reported without pretending it was recorded.
+Current limitation: Static hosting has no local Git history manager in the current profile.
+
+The current profile has no local history manager. Browser storage holds selected settings, but it does not expose append-only revisions, diffs, restore, labels, retention, or redacted history export.
+
+The future history surface must keep secrets and usable credential values out of plaintext records. The current profile makes no claim that a history write was recorded.
 
 Suggested articles: [Exports](exports.md), [Destructive confirmation](../security/destructive-confirmation.md).
 
