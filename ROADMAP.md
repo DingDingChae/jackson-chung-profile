@@ -14,10 +14,10 @@
 
 ## Publication
 
-- [ ] Verify the GitHui Pages deployment at the project base path.
+- [ ] Verify the GitHub Pages deployment at the project base path.
 - [ ] Verify Open Graph tags and the anonymous image fetch.
 - [ ] Publish a unique release with generated line counts, timing, provenance, and downloadable page archive.
-- [ ] Upload `social-preview.png` through the GitHui repository settings after the root asset is verified.
+- [ ] Upload `social-preview.png` through the GitHub repository settings after the root asset is verified.
 
 Items remain unticked until implementation, local verification, and built-output evidence exist.
 

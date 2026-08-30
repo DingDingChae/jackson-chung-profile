@@ -9,7 +9,7 @@ The documentation lane owns the public inventory, categorized feature articles, 
 - `npm run check:features` validates the hand-written inventory and every linked article and implementation path.
 - `npm run check:vocabulary` validates the public boundary when a private source is explicitly available, and otherwise reports an outsider skip.
 - `npm run count:lines` is the only supported line-count route.
-- The GitHui workflow builds and deploys, but does not run test or lint jobs.
+- The GitHub workflow builds and deploys, but does not run test or lint jobs.
 
 ## Remaining work
 
@@ -17,5 +17,5 @@ The UI lane must implement the profile and the declared surfaces under `src/`. A
 
 ## Privacy boundary
 
-The public Oak Kay must not contain the phone number, original résumé, credential values, private vocabulary values, or unapproved profile claims. Static browser storage is not equivalent to an operating-system credential vault, and the page must say so where relevant.
+The public repository must not contain the phone number, original résumé, credential values, private vocabulary values, or unapproved profile claims. Static browser storage is not equivalent to an operating-system credential vault, and the page must say so where relevant.
 

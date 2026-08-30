@@ -45,7 +45,7 @@
     {"id":"file-import","surface":"Converter","implementation":"src/App.tsx","docs":"docs/tools/file-converter.md","localized":true,"persistence":"browser storage","checks":["built-output","privacy","accessibility"]},
     {"id":"responsive-accessibility","surface":"All surfaces","implementation":"src/App.tsx","docs":"docs/accessibility/responsive-accessibility.md","localized":true,"persistence":"none","checks":["built-output","accessibility"]},
     {"id":"social-embed","surface":"Published page","implementation":"index.html","docs":"docs/publication/social-embed.md","localized":true,"persistence":"build metadata","checks":["content","built-output","privacy"]},
-    {"id":"publication","surface":"GitHui Pages","implementation":".github/workflows/pages.yml","docs":"docs/publication/release.md","localized":true,"persistence":"release metadata","checks":["content","privacy"]}
+    {"id":"publication","surface":"GitHub Pages","implementation":".github/workflows/pages.yml","docs":"docs/publication/release.md","localized":true,"persistence":"release metadata","checks":["content","privacy"]}
   ]
 }
 
