@@ -38,6 +38,13 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Generate build provenance environment
+        shell: pwsh
+        run: |
+          $record = node scripts/build-provenance.mjs | ConvertFrom-Json
+          "VITE_BUILD_VERSION=$($record.version)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "VITE_BUILD_UPDATED_AT=$($record.updatedAt)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
       - name: Build static output
         run: npm run build
 

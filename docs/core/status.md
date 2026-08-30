@@ -1,8 +1,8 @@
 # Status
 
-The status view shows current version, provenance time, deployed commit, deployment state, check state, release links, and known limitations. A check that has not run is shown as unrun. A deployment that has not been confirmed is shown as pending.
+The status view reads the build-bound static `build-provenance.json` record from the same base path as the running page. It shows the record's version, updated-at time, and commit when those fields validate. It reports whether the static record was served or is still being read, and it keeps unavailable provenance visibly unavailable.
 
-When the shared status service is unavailable, the page shows a local status view and explains that it was not synchronized. It never presents a hard-coded success state.
+The page does not infer a deployment or release result from a hard-coded value. A check that has not run remains unrun, and the local Chuts are identified as separate from publication. When a shared status service is unavailable, the page remains a local status view and explains that it was not synchronized.
 
 Suggested articles: [Version provenance](version-provenance.md), [Release process](../publication/release.md).
 
