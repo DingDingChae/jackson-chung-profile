@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "commit": "22838938874c714df7d2981b577436da43770cfb",
+  "buildCommand": "npm run build",
+  "captureMethod": "lowlevel-computer-use-cheap on a named off-screen Windows desktop",
+  "browser": "Microsoft Edge guest profile",
+  "viewport": {
+    "width": 929,
+    "height": 1004,
+    "scale": 1
+  },
+  "privacy": {
+    "visibleDesktopUsed": false,
+    "userProfileUsed": false,
+    "phoneNumberPresent": false,
+    "sourceResumePresent": false
+  },
+  "captures": [
+    {
+      "path": "docs/captures/profile-home-2283893.png",
+      "state": "profile-home",
+      "interaction": "initial-load",
+      "visuallyInspected": true
+    },
+    {
+      "path": "docs/captures/settings-2283893.png",
+      "state": "settings",
+      "interaction": "activate-settings-tab",
+      "visuallyInspected": true
+    },
+    {
+      "path": "docs/captures/focused-mode-2283893.png",
+      "state": "focused-profile-mode",
+      "interaction": "enable-focused-profile-mode",
+      "visuallyInspected": true
+    },
+    {
+      "path": "docs/captures/regex-workbench-2283893.png",
+      "state": "regex-workbench",
+      "interaction": "open-anchored-regex-builder",
+      "visuallyInspected": true
+    },
+    {
+      "path": "docs/captures/command-palette-2283893.png",
+      "state": "command-palette",
+      "interaction": "open-command-palette",
+      "visuallyInspected": true
+    }
+  ]
+}

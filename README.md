@@ -23,7 +23,32 @@ Run `npm run check:features` to validate the hand-written capability inventory a
 
 ## Captures
 
-The repository will contain built-output captures for the profile, settings, tools, empty states, error states, themes, and narrow layouts after the production surface is complete. Source previews do not count as evidence. The current inventory records these captures as pending rather than implying they exist.
+The first real built-output capture set covers the opening profile, settings, focused profile mode, the regular-expression workbench, and the command palette. See [the capture index](docs/captures/README.md) for the exact commit, method, and evidence boundary. Source previews do not count as evidence, and all uncaptured inventory rows remain pending.
+
+<details>
+<summary>Opening professional profile</summary>
+
+![Jackson Chung professional profile opening screen](docs/captures/profile-home-2283893.png)
+
+</details>
+
+<details>
+<summary>Settings and focused profile mode</summary>
+
+![Profile settings with language and local preference controls](docs/captures/settings-2283893.png)
+
+![Focused profile mode with optional language controls removed](docs/captures/focused-mode-2283893.png)
+
+</details>
+
+<details>
+<summary>Search and navigation tools</summary>
+
+![Anchored regular-expression workbench](docs/captures/regex-workbench-2283893.png)
+
+![Command palette with professional profile destinations](docs/captures/command-palette-2283893.png)
+
+</details>
 
 ## Human effort estimate
 
