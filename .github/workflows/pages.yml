@@ -19,8 +19,13 @@ jobs:
       GITHUB_RUN_ID: ${{ github.run_id }}
       GITHUB_RUN_NUMBER: ${{ github.run_number }}
       GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
-      GITHUB_RUN_STARTED_AT: ${{ github.run_started_at }}
     steps:
+      - name: Record workflow start
+        shell: pwsh
+        run: |
+          $started = [DateTimeOffset]::UtcNow.ToString('o')
+          "WORKFLOW_STARTED_AT=$started" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
       - name: Check out source
         uses: actions/checkout@v4
 
@@ -62,13 +67,13 @@ jobs:
             workflowRun = $env:GITHUB_RUN_ID
             workflowRunNumber = $env:GITHUB_RUN_NUMBER
             workflowRunAttempt = $env:GITHUB_RUN_ATTEMPT
-            workflowStarted = $env:GITHUB_RUN_STARTED_AT
+            workflowStarted = $env:WORKFLOW_STARTED_AT
             builtAt = [DateTimeOffset]::UtcNow.ToString('o')
             pagesDeployment = '${{ steps.deployment.outputs.page_url }}'
           }
           $provenance | ConvertTo-Json | Out-File (Join-Path $releaseDirectory 'provenance.json') -Encoding utf8
           Compress-Archive -Path (Join-Path $env:GITHUB_WORKSPACE 'dist\*') -DestinationPath (Join-Path $releaseDirectory "jackson-chung-profile-$env:GITHUB_SHA.zip") -Force
-          $started = [DateTimeOffset]::Parse($env:GITHUB_RUN_STARTED_AT)
+          $started = [DateTimeOffset]::Parse($env:WORKFLOW_STARTED_AT)
           $beforeRelease = [DateTimeOffset]::UtcNow
           $elapsed = $beforeRelease - $started
           $duration = '{0:00}:{1:00}:{2:00}' -f [math]::Floor($elapsed.TotalHours), $elapsed.Minutes, $elapsed.Seconds
@@ -104,7 +109,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $started = [DateTimeOffset]::Parse($env:GITHUB_RUN_STARTED_AT)
+          $started = [DateTimeOffset]::Parse($env:WORKFLOW_STARTED_AT)
           $completed = [DateTimeOffset]::UtcNow
           $elapsed = $completed - $started
           $duration = '{0:00}:{1:00}:{2:00}' -f [math]::Floor($elapsed.TotalHours), $elapsed.Minutes, $elapsed.Seconds
