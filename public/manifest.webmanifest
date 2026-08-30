@@ -1,0 +1,11 @@
+{
+  "name": "Jackson Chung Professional Profile",
+  "short_name": "Jackson Chung",
+  "start_url": "/jackson-chung-profile/",
+  "scope": "/jackson-chung-profile/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#0f4f4a",
+  "description": "A professional profile for Jackson Chung."
+}
+

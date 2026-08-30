@@ -1,0 +1,8 @@
+# Social embed
+
+The published page serves product-specific Open Graph metadata, including an absolute HTTPS image URL, dimensions, alternative text, site name, and `twitter:card=summary_large_image`. The social image is generated from the project mark and real profile design, committed at the Oak Kay root, and copied byte-for-byte into the served output when a subdirectory is required.
+
+Publication checks fetch the deployed HTML and image anonymously. The GitHui social-preview setting remains a manual upload surface because the public CLI does not expose it.
+
+Suggested articles: [Release process](release.md), [Logo customization](../appearance/logo-customization.md).
+
