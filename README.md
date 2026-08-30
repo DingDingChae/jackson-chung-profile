@@ -4,7 +4,7 @@ Jackson Chung's public professional profile for customer service, organized oper
 
 **Live profile:** https://dingdingchae.github.io/jackson-chung-profile/
 
-**Build:** `build.bat`  |  **Installable archive:** `build-installer.bat`  |  **Docs:** [docs/README.md](docs/README.md)
+**Build:** `build.bat`  |  **Offline archive:** `build-installer.bat`  |  **Docs:** [docs/README.md](docs/README.md)
 
 ## Contents
 
@@ -15,15 +15,15 @@ Jackson Chung's public professional profile for customer service, organized oper
 
 ## Privacy
 
-The public page omits the phone number and the original résumé file. Local settings remain in browser storage. Sensitive values are excluded from ordinary exports and public records.
+The public page omits the phone number and the original résumé file. Local settings remain in browser storage. Sensitive values are excluded from ordinary exports and public records. The privacy check scans tracked text files for phone-number-shaped values, machine-specific paths, résumé source names, and attachment paths.
 
 ## Verification
 
-Run `npm run check:features` to validate the hand-written capability inventory, `npm run check:vocabulary` for the public boundary check, and `npm run count:lines` for the committed line-count table. The release notes record the exact commit and generated counts used for each release.
+Run `npm run check:features` to validate the hand-written capability inventory and its red-then-green self-tests, `npm run check:vocabulary` for the public boundary and optional canonical hash-lock check, `node scripts/check-social-preview.mjs` for the social image, and `npm run count:lines` for the committed line-count table. The release notes record the exact commit and generated counts used for each release.
 
 ## Captures
 
-The repository will contain built-output captures for the profile, settings, tools, empty states, error states, themes, and narrow layouts after the production surface is complete. Source previews do not count as evidence.
+The repository will contain built-output captures for the profile, settings, tools, empty states, error states, themes, and narrow layouts after the production surface is complete. Source previews do not count as evidence. The current inventory records these captures as pending rather than implying they exist.
 
 ## Human effort estimate
 

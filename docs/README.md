@@ -40,5 +40,5 @@ This directory contains the public documentation for the Jackson Chung profile. 
 
 ## Review rule
 
-The hand-written `feature-completeness.json` is the source list for this article index. Run `npm run check:features` after changing either list. A missing article, implementation link, localized declaration, or verification list fails the check.
+The hand-written `feature-completeness.json` is the source list for this article index. Run `npm run check:features` after changing either list. A missing article, implementation link, localization state, evidence state, or verification list fails the check. Rows distinguish implemented, equivalent, and unavailable capabilities from their independent pending or verified evidence state.
 
