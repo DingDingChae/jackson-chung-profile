@@ -1,8 +1,12 @@
 # Toy locks
 
-Each rendered element can have an independent, opt-in toy lock using PIN, password, or the documented multi-factor combinations. A locked target remains readable but refuses protected actions and opens its own anchored authentication prompt.
+Current state: browser equivalent.
 
-These locks are a user-experience speed bump, not encryption or protection from another person using the device. Credentials are never placed in exports, logs, history, or public files. Clearing page storage resets the local locks.
+Current limitation: The current profile offers one local toggle equivalent, not independent credentials and six-factor lock policies for every element.
+
+The current profile offers one local toggle for profile controls and a browser-only PIN setup dialog. It does not provide independent locks for every rendered element or the six-factor policy set.
+
+The local toggle is a user-experience speed bump, not encryption or protection from another person using the device. Clearing page storage resets the local toggle. Independent credential storage and per-element lock behavior remain unavailable.
 
 Suggested articles: [Support Tickets](support-tickets.md), [Unlock ladder](unlock-ladder.md), [Destructive confirmation](destructive-confirmation.md).
 

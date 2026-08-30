@@ -1,8 +1,12 @@
 # Changelog viewer
 
-The in-page changelog lists every recorded release with its version, release date, categorized changes, and a link to the completing commit. It provides a typed and calendar date filter, plain-text search with optional regular expressions, copy, and filtered export.
+Current state: unavailable.
 
-Unknown history is shown as unknown. Entries, dates, and commit links are never invented. Invalid dates remain visible for correction instead of clearing the user's input.
+Current limitation: The current profile does not yet include a release history viewer with validated commit links.
+
+The current profile does not include an in-page changelog viewer. Its release records are not exposed through a date-filtered, searchable, copyable, or exportable surface.
+
+When implemented, unknown history must remain unknown, entries and commit links must be factual, and invalid typed dates must remain visible for correction.
 
 Suggested articles: [Version provenance](version-provenance.md), [Search and regular expressions](../navigation/search-and-regex.md).
 

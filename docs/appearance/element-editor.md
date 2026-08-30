@@ -1,8 +1,12 @@
 # Element appearance editor
 
-Every rendered element has an appearance route from its context menu and keyboard equivalent. The editor supports per-state overrides, typography, color, shape, spacing, borders, fills, shadows, effects, transforms, presets, undo, redo, reset, import, export, and local history.
+Current state: browser equivalent.
 
-If a browser cannot represent a property, that property remains visible with the exact limitation. The editor is anchored to its target, remains inside the viewport, and returns focus when closed.
+Current limitation: A browser equivalent exposes live preview controls and explains that layered per-state editing is unavailable on the static host.
+
+The current browser equivalent exposes a live preview-card appearance route from the Appearance surface. It does not expose a context-menu route for every rendered element.
+
+If a browser cannot represent a property, the eventual editor must keep it visible with the exact limitation. The full per-state, layered editor remains unavailable on this static profile.
 
 Suggested articles: [Menus and overlays](../navigation/menus-and-overlays.md), [Local history](../data/local-history.md).
 

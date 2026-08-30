@@ -1,8 +1,12 @@
 # Infinite color picker
 
-The color picker combines a continuous spectrum or wheel with numeric HEX, RGB, HSL, HSV, HWB, CIELAB, LCH, OKLab, OKLCH, and CMYK representations. Alpha, gamut, and accessible contrast remain visible. Recent colors and swatches supplement the continuous control rather than replacing it.
+Current state: browser equivalent.
 
-The rainbow choice is a sentinel rendered through CSS. Reduced motion settles on one hue, and one global speed setting keeps all rainbow surfaces synchronized.
+Current limitation: The browser equivalent provides native color input plus a typed color value. Full multi-space translation and continuous picker controls are not available yet.
+
+The current browser equivalent provides a native color input and a typed color value. It does not yet provide the full continuous picker or multi-space translator.
+
+The full rainbow sentinel and synchronized CSS animation are not available in the current profile. Reduced-motion behavior remains a requirement for the eventual implementation.
 
 Suggested articles: [Material appearance](material-appearance.md), [Element editor](element-editor.md).
 
