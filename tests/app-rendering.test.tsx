@@ -1,5 +1,5 @@
 /** @vitest-environment jsdom */
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { App } from '../src/App';
 
@@ -33,5 +33,17 @@ describe('profile rendering contracts', () => {
     expect(screen.getByRole('dialog', { name: /regular expression workbench/i })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /close builder/i }));
     expect(document.activeElement).toBe(builderButton);
+  });
+
+  it('inspects misleading extensions from bytes and exposes a validated conversion download', async () => {
+    render(<App />);
+    fireEvent.click(screen.getAllByRole('tab', { name: /file converter/i })[0]);
+    const chooser = screen.getByLabelText(/choose file/i) as HTMLInputElement;
+    fireEvent.change(chooser, { target: { files: [new File(['{"name":"Jackson"}'], 'profile.png', { type: 'image/png' })] } });
+    await waitFor(() => expect(screen.getByText(/Detected from bytes:/i)).toBeTruthy());
+    expect(screen.getByText(/JSON ·/i)).toBeTruthy();
+    expect(screen.getByLabelText(/safe local file preview/i).textContent).toContain('Jackson');
+    fireEvent.click(screen.getByRole('button', { name: /convert json to markdown/i }));
+    expect(screen.getByRole('link', { name: /download validated markdown/i })).toBeTruthy();
   });
 });
